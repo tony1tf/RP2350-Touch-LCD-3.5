@@ -1,0 +1,17 @@
+Oscilloscope for the Waveshare RP2350-Touch-LCD-3.5
+Copyright 2026 tony1tf
+
+This sketch builds on work by others:
+
+* The hardware details - the LCD pin assignments, the ST7796 panel initialisation
+  register values and the FT6336 touch controller register addresses - are taken from
+  Waveshare's example package for this board:
+      https://github.com/waveshareteam/RP2350-Touch-LCD-3.5
+  Copyright Waveshare, licensed under the Apache License, Version 2.0.
+
+* The text font in font_aa.h is rasterised from Noto Sans Mono:
+      https://github.com/notofonts/latin-greek-cyrillic
+  Copyright 2022 The Noto Project Authors, licensed under the SIL Open Font License,
+  Version 1.1.  A copy of that licence is in OFL.txt.
+
+Everything else was written for this board by tony1tf, with help from Cline.
